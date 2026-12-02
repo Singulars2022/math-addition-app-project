@@ -1,31 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <title>Juego de sumas</title>
 </head>
-
 <body>
-    <div id="canvas">
-        <div id="primary-number"></div>
-        <div id="add">+</div>
-        <div id="secondary-number"> </div>
-        <div id="equal">=</div>
-        <div>
-            <input type="number" id="guess">
+    <form id="addition-form">
+        <div id="canvas">
+            <input type="number" id="primary-number" disabled aria-label="Primer número">
+            <div id="add">+</div>
+            <input type="number" id="secondary-number" disabled aria-label="Segundo número">
+            <div id="equal">=</div>
+            <input type="number" id="guess" aria-label="Tu respuesta">
+            <button id="btn" type="submit">Comprobar</button>
         </div>
-        <div>
-            <button id="btn">check</button>
-        </div>
-
-    </div>
-    <div id="message">
-    </div>
+        <div id="message" aria-live="polite"></div>
+    </form>
     <script src="app.js"></script>
 </body>
-
 </html>

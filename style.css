@@ -2,6 +2,8 @@ body {
     background: lightskyblue;
 }
 
+#addition-form { margin: 0; }
+
 #canvas {
     box-sizing: border-box;
     display: flex;
@@ -15,36 +17,34 @@ body {
 
 #primary-number,
 #secondary-number {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 40px;
-    font-weight: bold;
+    box-sizing: border-box;
     width: 125px;
     height: 125px;
-    box-sizing: border-box;
+    padding: 0;
+    background: transparent;
+    color: black;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    opacity: 1;
 }
 
-#primary-number {
-    border: solid 4px green;
-}
-
-#secondary-number {
-    border: solid 4px blue;
-}
+#primary-number { border: solid 4px green; }
+#secondary-number { border: solid 4px blue; }
 
 #add,
 #equal {
-    font-weight: bold;
-    font-size: 40px;
     padding: 5px;
+    font-size: 40px;
+    font-weight: bold;
 }
 
-input {
-    border: solid 2px cyan;
+#guess {
+    box-sizing: border-box;
     width: 150px;
-    height: 30px;
+    height: 35px;
     padding-left: 25px;
+    border: solid 2px cyan;
 }
 
 button {
@@ -57,9 +57,16 @@ button {
 }
 
 #message {
-    text-align: center;
-    background-color: white;
     padding: 5px;
+    background-color: white;
     font-size: 2rem;
+    text-align: center;
+}
 
+@media (max-width: 720px) {
+    #canvas {
+        flex-wrap: wrap;
+        width: calc(100% - 2rem);
+        padding: 1rem;
+    }
 }
